@@ -1,0 +1,43 @@
+MARKETING DATA SUMMARY
+==================================================
+
+Rows: 26
+Columns: 6
+
+Column Names:
+- user_id
+- signup_date
+- campaign
+- purchase_amount
+- status
+- timestamp
+
+Missing Values:
+user_id            0
+signup_date        0
+campaign           0
+purchase_amount    1
+status             0
+timestamp          0
+
+Status Counts:
+status
+converted        18
+not_converted     8
+
+Campaign Counts:
+campaign
+Instagram Ads     8
+Google Ads        7
+Email Campaign    6
+Referral          5
+
+Purchase Amount Summary:
+count     25.000000
+mean     100.020000
+std       95.866713
+min        0.000000
+25%        0.000000
+50%       80.000000
+75%      180.000000
+max      300.000000
